@@ -1589,6 +1589,46 @@ img {
   color: var(--white);
 }
 
+#pricing .plan {
+  background: var(--white);
+  border-color: var(--line);
+  box-shadow: 0 12px 32px rgba(18, 17, 9, 0.06);
+}
+
+#pricing .plan.featured {
+  background: linear-gradient(160deg, #fff8e6, var(--white) 70%);
+  border-color: rgba(184, 134, 43, 0.4);
+  box-shadow: 0 16px 36px rgba(184, 134, 43, 0.12);
+}
+
+#pricing .plan-name {
+  color: var(--ink-soft);
+}
+
+#pricing .plan-price {
+  color: var(--ink);
+}
+
+#pricing .plan-price span,
+#pricing .plan-desc {
+  color: var(--ink-soft);
+}
+
+#pricing .plan-features li {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+#pricing .plan .btn-ghost-dark {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--gold-3);
+}
+
+#pricing .plan .btn-ghost-dark:hover {
+  background: #fff8e6;
+}
+
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
